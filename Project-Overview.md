@@ -15,3 +15,12 @@ Plan to partially use the following previously discussed and/or implemented topi
 Use MQTT protocol with AWS services.\
 Monitoring I/O ports on Rasberry Pi board and raise hardware interrupts.\
 Handling hardware interrupts.
+# Shared Material
+TBD
+# Source Code Organization
+TBD
+# Team project members
+artb83
+# Schedule page
+TBD
+
