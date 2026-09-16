@@ -7,7 +7,7 @@ Yocto
 [Rasberry Pi 3 B+](https://www.sparkfun.com/raspberry-pi-3-b.html?src=raspberrypi#content-features)
 # Previously Discussed Content
 Plan to partially use the following previously discussed and/or implemented topics:
-* aesdsocket and aesdchar assignments' content to implement MQTT communication and device driver that controls I/Os and store related information.
+* aesdsocket and aesdchar assignments' content to implement MQTT communication and device driver that controls I/Os and stores related information.
 * Signals subscription and handling.
 * Waiting and sleeping.
 * Multi-threading, threads synchronization and control.
